@@ -1,8 +1,8 @@
 CargoCamp database backup
 
-Created UTC: 2026-12-25_12-17-01
+Created UTC: 2026-12-26_12-17-01
 Database: cargo_camp
 Tables: 62
-Compressed size: 137516 bytes
-SHA-256 before encryption: f7ca999c5190d22ecae1c166815a102d127c88a9bd70ae6551e1910ccc49120c
+Compressed size: 138191 bytes
+SHA-256 before encryption: 648079f878810f42a7c5c292d0f4bd268f6158e2d86c20a30220ba11f8329d3e
 Encryption: AES-256-CBC, PBKDF2, 200000 iterations
